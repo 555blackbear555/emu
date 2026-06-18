@@ -9,7 +9,7 @@ FetchContent_Declare(JUCE
 FetchContent_MakeAvailable(JUCE)
 
 juce_add_gui_app(emu
-    PRODUCT_NAME "Emu Tone Matrix"
+    PRODUCT_NAME "emu"
     BUNDLE_ID    "com.emu.tonematrix")
 
 juce_generate_juce_header(emu)
